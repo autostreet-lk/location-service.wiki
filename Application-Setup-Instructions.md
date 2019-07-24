@@ -1,5 +1,3 @@
-# Application Setup Instructions
-
 This application is intended to be deployed in a docker container. In order to deploy the application in the docker, please follow the instructions given below. 
 
 &nbsp;
@@ -10,6 +8,8 @@ This application is intended to be deployed in a docker container. In order to d
 
 All the containers are intercommunicated through a shared network called **<mark>autostreet_shared</mark>**.  
 
+&nbsp;
+&nbsp;
 
 ### Listing the docker networks 
 First check whether the network is already created in the docker platform. This can be done with the following console command. 
